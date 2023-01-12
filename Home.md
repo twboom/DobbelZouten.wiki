@@ -1,1 +1,1 @@
-Welcome to the DobbelZouten wiki!
+Welkom op de Wiki van DobbelZouten, hier staan alle functies uitgelegd. Gebruik de zijbalk om te navigeren.
